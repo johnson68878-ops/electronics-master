@@ -1,0 +1,15 @@
+*.keystore
+*.apk
+*.aab
+out/
+out-*/
+work/
+dist/
+__pycache__/
+*.apk
+*.aab
+*.keystore
+*.jks
+# build.py 由 .b64 還原的圖示，不入庫
+res/mipmap-*/ic_launcher.png
+chrome-extension/icons/*.png
